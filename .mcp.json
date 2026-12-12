@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bodymaxxing": {
+      "type": "http",
+      "url": "https://bodymaxxing.org/api/mcp"
+    }
+  }
+}

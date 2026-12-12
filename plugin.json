@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bodymaxxing",
+  "version": "1.0.0",
+  "description": "Zero-auth Streamable HTTP MCP server for BodyMaxxing (bodymaxxing-mcp v1.0.0, 3 live tools): compute biological age and 10-year mortality score using the peer-reviewed Levine et al. (2018) PhenoAge equation from standard CBC/CMP bloodwork, estimate US Navy body fat, FFMI, V-taper, and waist-to-height benchmarks, and compare 1-year and 5-year longevity clinic, DEXA, MRI, and wearable stack costs.",
+  "author": {
+    "name": "BodyMaxxing",
+    "email": "hello@bodymaxxing.org",
+    "url": "https://bodymaxxing.org"
+  },
+  "homepage": "https://bodymaxxing.org",
+  "repository": "https://github.com/FlicLabs/bodymaxxing-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "longevity",
+    "phenoage",
+    "biometrics",
+    "bloodwork",
+    "body-composition",
+    "dexa",
+    "health",
+    "streamable-http"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "bodymaxxing",
+  "owner": {
+    "name": "FlicLabs",
+    "email": "hello@bodymaxxing.org"
+  },
+  "metadata": {
+    "description": "Official BodyMaxxing Cursor plugin marketplace: Zero-auth biometrics MCP: Levine PhenoAge biological age, US Navy body fat & longevity ROI."
+  },
+  "plugins": [
+    {
+      "name": "bodymaxxing",
+      "source": ".",
+      "description": "Zero-auth Streamable HTTP MCP server for BodyMaxxing (bodymaxxing-mcp v1.0.0, 3 live tools): compute biological age and 10-year mortality score using the peer-reviewed Levine et al. (2018) PhenoAge equation from standard CBC/CMP bloodwork, estimate US Navy body fat, FFMI, V-taper, and waist-to-height benchmarks, and compare 1-year and 5-year longevity clinic, DEXA, MRI, and wearable stack costs."
+    }
+  ]
+}

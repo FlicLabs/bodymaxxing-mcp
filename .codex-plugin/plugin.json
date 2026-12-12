@@ -1,0 +1,48 @@
+{
+  "name": "bodymaxxing",
+  "version": "1.0.0",
+  "description": "Zero-auth Streamable HTTP MCP server for BodyMaxxing (bodymaxxing-mcp v1.0.0, 3 live tools): compute biological age and 10-year mortality score using the peer-reviewed Levine et al. (2018) PhenoAge equation from standard CBC/CMP bloodwork, estimate US Navy body fat, FFMI, V-taper, and waist-to-height benchmarks, and compare 1-year and 5-year longevity clinic, DEXA, MRI, and wearable stack costs.",
+  "author": {
+    "name": "BodyMaxxing",
+    "url": "https://bodymaxxing.org"
+  },
+  "homepage": "https://bodymaxxing.org",
+  "repository": "https://github.com/FlicLabs/bodymaxxing-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "longevity",
+    "phenoage",
+    "biometrics",
+    "bloodwork",
+    "body-composition",
+    "dexa",
+    "health",
+    "streamable-http"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "BodyMaxxing",
+    "shortDescription": "Levine PhenoAge bloodwork, body composition & longevity ROI",
+    "longDescription": "Zero-auth Streamable HTTP MCP server for BodyMaxxing (bodymaxxing-mcp v1.0.0, 3 live tools): compute biological age and 10-year mortality score using the peer-reviewed Levine et al. (2018) PhenoAge equation from standard CBC/CMP bloodwork, estimate US Navy body fat, FFMI, V-taper, and waist-to-height benchmarks, and compare 1-year and 5-year longevity clinic, DEXA, MRI, and wearable stack costs.",
+    "developerName": "BodyMaxxing",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://bodymaxxing.org",
+    "supportURL": "https://bodymaxxing.org/llms.txt",
+    "privacyPolicyURL": "https://github.com/FlicLabs/bodymaxxing-mcp/blob/main/SECURITY.md",
+    "defaultPrompt": [
+      "Calculate my Levine (2018) PhenoAge biological age from my CBC and CMP lab values.",
+      "Estimate my US Navy body fat percentage, V-taper ratio, and waist-to-height benchmark.",
+      "Compare 1-year and 5-year cash and opportunity costs across DEXA scans, MRI, wearables, and longevity clinics."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": [],
+    "brandColor": "#0891B2"
+  }
+}
