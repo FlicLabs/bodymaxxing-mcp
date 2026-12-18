@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 · 2026-12-18
+
+Estimate PhenoAge and body composition or compare example prices for tests and wearables. Free MCP tools for adults. No sign-in or paid scan required.
+
 All notable changes to `FlicLabs/bodymaxxing-mcp` are documented in this file.
 
 ## [1.0.0] - 2026-12-12

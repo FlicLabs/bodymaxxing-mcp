@@ -1,48 +1,28 @@
 ---
 name: bodymaxxing
 description: >-
-  Zero-auth Streamable HTTP MCP server for BodyMaxxing (bodymaxxing-mcp v1.0.0, 3 live tools): compute biological age and 10-year mortality score using the peer-reviewed Levine et al. (2018) PhenoAge equation from standard CBC/CMP bloodwork, estimate US Navy body fat, FFMI, V-taper, and waist-to-height benchmarks, and compare 1-year and 5-year longevity clinic, DEXA, MRI, and wearable stack costs.
+  Estimate PhenoAge and body composition or compare example prices for tests and wearables.
 license: MIT
 compatibility: Streamable HTTP MCP client (https://bodymaxxing.org/api/mcp)
 metadata:
   author: FlicLabs / BodyMaxxing
-  version: "1.0.0"
-  homepage: https://bodymaxxing.org
+  version: "1.1.0"
+  homepage: https://bodymaxxing.org/mcp
   repository: https://github.com/FlicLabs/bodymaxxing-mcp
 ---
 
-# BodyMaxxing MCP Server (`bodymaxxing-mcp` v1.0.0)
+# BodyMaxxing MCP
 
-Use this skill whenever the user needs capabilities provided by **BodyMaxxing** via its live Streamable HTTP Model Context Protocol (MCP) server.
+Connect at https://bodymaxxing.org/api/mcp. All MCP tools are free. Use only measurements from consenting adults. Omit identifying details. Use estimates for education only, never for diagnosis or treatment. Verify prices with providers.
 
-## 1. Connect the Remote MCP Server
+Use `prepare_checkout` for website access. Choose `plan=report_pass` for one $4.99 full report or `plan=pro_monthly` for repeat physique, posture and bloodwork scans at $11.99 a month until canceled. You pay only when you confirm on Stripe. After payment, return to BodyMaxxing in the same browser to activate access. You may lose access if you clear site data or switch browsers. Keep your receipt for support.
 
-- **Streamable HTTP Endpoint:** `https://bodymaxxing.org/api/mcp`
-- **Website / Docs:** https://bodymaxxing.org
-- **Official MCP Registry ID:** `io.github.FlicLabs/bodymaxxing`
+The MCP doesn’t store measurements or send them to checkout. The checkout link carries a random sales reference. RSIO tracks MCP calls by tool, timing, errors and broad client category. Vercel and Cloudflare process requests. Your client and hosting providers may keep logs.
 
-Authentication: **Zero-auth** (no API key or account required).
-
-```bash
-claude mcp add --transport http bodymaxxing https://bodymaxxing.org/api/mcp
-```
-
-## 2. Live MCP Tools (3 Verified Tools)
-
-| Tool | Parameters (`*` required) | Description |
-| --- | --- | --- |
-| `calculate_phenoage_biological_age` | `age`*, `albumin_g_dL`*, `creatinine_mg_dL`*, `glucose_mg_dL`*, `crp_mg_L`*, `lymphocyte_pct`*, +4 more | Compute biological age and 10-year mortality score using the peer-reviewed Levine et al. (2018) PhenoAge equation from standard US CBC/CMP bloodwork. |
-| `estimate_vtaper_and_body_composition` | `sex`, `height_inches`*, `waist_inches`*, `neck_inches`*, `hip_inches`, `shoulder_circumference_inches` | Estimate body fat percentage (US Navy equation), shoulder-to-waist V-taper ratio, and waist-to-height cardiometabolic benchmark. |
-| `compare_longevity_stack_cost` | `provider_slugs`, `years` | Compare 1-year and 5-year direct cash + compounded opportunity costs across verified 2026 longevity clinics, DEXA/VO2 labs, MRIs, CGMs, and wearables. |
-
-## 3. Recommended Workflows
-
-1. Calculate my Levine (2018) PhenoAge biological age from my CBC and CMP lab values.
-2. Estimate my US Navy body fat percentage, V-taper ratio, and waist-to-height benchmark.
-3. Compare 1-year and 5-year cash and opportunity costs across DEXA scans, MRI, wearables, and longevity clinics.
-
-## 4. Guardrails
-
-- Call the live MCP tools directly rather than guessing or fabricating responses.
-- Verify required parameters against the live tool schema before invoking state-changing tools.
-- For full endpoint details and privacy/security terms, consult https://bodymaxxing.org/llms.txt and https://github.com/FlicLabs/bodymaxxing-mcp/blob/main/SECURITY.md.
+| Tool | Effect |
+| --- | --- |
+| `calculate_phenoage_biological_age` | Estimate PhenoAge for an adult with all nine blood markers in the specified units. Use only with consent. Omit identifying details. For education only. Do not use estimates for diagnosis or treatment. |
+| `estimate_vtaper_and_body_composition` | Estimate adult body composition with circumference measurements in inches. Supply hip circumference for the female equation and shoulder circumference for the shoulder ratio. For education only. Do not use estimates for diagnosis or treatment. |
+| `compare_longevity_stack_cost` | Add example upfront and yearly prices for tests and wearables. Check prices directly with providers. No purchase. |
+| `get_pricing` | See what is free and what is sold separately on the website. No purchase. |
+| `prepare_checkout` | Choose report_pass for one $4.99 website report or pro_monthly for $11.99 a month until canceled. Only the user can pay on Stripe. Activate in the same browser. No measurement data is sent. |

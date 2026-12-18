@@ -7,21 +7,21 @@
     "url": "https://bodymaxxing.org"
   },
   "metadata": {
-    "description": "Official BodyMaxxing Claude Code plugin marketplace: Zero-auth biometrics MCP: Levine PhenoAge biological age, US Navy body fat & longevity ROI.",
-    "version": "1.0.0"
+    "description": "Estimate PhenoAge and body composition or compare example prices for tests and wearables.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "bodymaxxing",
       "source": "./",
-      "description": "Zero-auth Streamable HTTP MCP server for BodyMaxxing (bodymaxxing-mcp v1.0.0, 3 live tools): compute biological age and 10-year mortality score using the peer-reviewed Levine et al. (2018) PhenoAge equation from standard CBC/CMP bloodwork, estimate US Navy body fat, FFMI, V-taper, and waist-to-height benchmarks, and compare 1-year and 5-year longevity clinic, DEXA, MRI, and wearable stack costs.",
-      "version": "1.0.0",
+      "description": "Estimate PhenoAge and body composition or compare example prices for tests and wearables.",
+      "version": "1.1.0",
       "author": {
         "name": "BodyMaxxing",
         "email": "hello@bodymaxxing.org",
         "url": "https://bodymaxxing.org"
       },
-      "homepage": "https://bodymaxxing.org",
+      "homepage": "https://bodymaxxing.org/mcp",
       "repository": "https://github.com/FlicLabs/bodymaxxing-mcp",
       "license": "MIT",
       "category": "health",
